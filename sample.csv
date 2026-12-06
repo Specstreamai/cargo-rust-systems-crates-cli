@@ -1,0 +1,51 @@
+Name,Ecosystem,Category,Org / Scope,Year,Updated,Repository,Source
+a2a-client-lf,Cargo,Rust Crates,a2aproject,2026,2026-11-26,https://github.com/a2aproject/a2a-rs,https://crates.io/crates/a2a-client-lf
+a3s-box-core,Cargo,Rust Crates,A3S Lab,2026,2026-09-23,https://github.com/A3S-Lab/Box,https://crates.io/crates/a3s-box-core
+a3s-use-extension,Cargo,Rust Crates,A3S Lab,2026,2026-09-11,https://github.com/A3S-Lab/Use,https://crates.io/crates/a3s-use-extension
+a3s-use-reconcile,Cargo,Rust Crates,A3S Lab,2026,2026-10-15,https://github.com/A3S-Lab/Use,https://crates.io/crates/a3s-use-reconcile
+a8e-test-support,Cargo,Rust Crates,a8e ai,2026,2026-04-14,https://github.com/a8e-ai/a8e,https://crates.io/crates/a8e-test-support
+aarg,Cargo,Rust Crates,joseym,2026,2026-07-05,https://github.com/joseym/aarg,https://crates.io/crates/aarg
+aarg-core,Cargo,Rust Crates,joseym,2026,2026-07-05,https://github.com/joseym/aarg,https://crates.io/crates/aarg-core
+aatxe,Cargo,Rust Crates,enekos,2026,2026-11-23,https://github.com/enekos/aatxe,https://crates.io/crates/aatxe
+abhedya-ffi,Cargo,Rust Crates,ParamTatva org,2026,2026-01-24,https://github.com/ParamTatva-org/abhedyam,https://crates.io/crates/abhedya-ffi
+abol-parser,Cargo,Rust Crates,Abel981,2026,2026-01-15,https://github.com/Abel981/abol,https://crates.io/crates/abol-parser
+abos-jbindgen,Cargo,Rust Crates,A Box of Scraps,2026,2026-11-14,https://github.com/A-Box-of-Scraps/abos-jni-rs,https://crates.io/crates/abos-jbindgen
+abv-contract,Cargo,Rust Crates,aoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoa,2026,2026-10-26,https://github.com/aoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoaoa/adequate_booru_viewer,https://crates.io/crates/abv-contract
+abyss-data-client,Cargo,Rust Crates,lexmount,2026,2026-12-03,https://github.com/lexmount/abyss-rs,https://crates.io/crates/abyss-data-client
+ac-heuristic,Cargo,Rust Crates,rebuildup,2026,2026-12-01,https://github.com/rebuildup/ac,https://crates.io/crates/ac-heuristic
+acceptevm,Cargo,Rust Crates,saefstroem,2026,2026-04-21,https://github.com/saefstroem/acceptevm,https://crates.io/crates/acceptevm
+account-model,Cargo,Rust Crates,,2026,2026-06-11,,https://crates.io/crates/account-model
+acde-host,Cargo,Rust Crates,,2026,2026-11-16,https://dopame.ai,https://crates.io/crates/acde-host
+acde-hostwin,Cargo,Rust Crates,0x00 Community,2026,2026-12-05,https://github.com/0x00-Community/acdev,https://crates.io/crates/acde-hostwin
+acde-vello,Cargo,Rust Crates,,2026,2026-11-16,https://dopame.ai,https://crates.io/crates/acde-vello
+acdert,Cargo,Rust Crates,,2026,2026-11-16,https://dopame.ai,https://crates.io/crates/acdert
+acop-hermes,Cargo,Rust Crates,Unka Malloc,2026,2026-11-07,https://github.com/Unka-Malloc/Agent-Context-Operators,https://crates.io/crates/acop-hermes
+acop-pi,Cargo,Rust Crates,Unka Malloc,2026,2026-11-07,https://github.com/Unka-Malloc/Agent-Context-Operators,https://crates.io/crates/acop-pi
+acorn-cmd,Cargo,Rust Crates,,2026,2026-11-28,https://code.ornl.gov/research-enablement/acorn,https://crates.io/crates/acorn-cmd
+acre-cli,Cargo,Rust Crates,jackroddy,2026,2026-11-25,https://github.com/jackroddy/acre,https://crates.io/crates/acre-cli
+acronym-engine,Cargo,Rust Crates,dpep,2026,2026-11-21,https://github.com/dpep/ae,https://crates.io/crates/acronym-engine
+act-policy,Cargo,Rust Crates,actcore,2026,2026-10-07,https://github.com/actcore/act-cli,https://crates.io/crates/act-policy
+actix-oauth2,Cargo,Rust Crates,Konvoy Dev,2026,2026-11-01,https://codeberg.org/Konvoy-Dev/actix-oauth2,https://crates.io/crates/actix-oauth2
+actolyte,Cargo,Rust Crates,paddyhoran,2026,2026-01-10,https://github.com/paddyhoran/actolyte,https://crates.io/crates/actolyte
+actrix-proto,Cargo,Rust Crates,Actrium,2026,2026-07-29,https://github.com/Actrium/actr,https://crates.io/crates/actrix-proto
+actrix-signer,Cargo,Rust Crates,Actrium,2026,2026-07-29,https://github.com/Actrium/actr,https://crates.io/crates/actrix-signer
+acts-plugin-web,Cargo,Rust Crates,yaojianpin,2026,2026-11-15,https://github.com/yaojianpin/acts.git,https://crates.io/crates/acts-plugin-web
+acts-server,Cargo,Rust Crates,yaojianpin,2026,2026-11-15,https://github.com/yaojianpin/acts.git,https://crates.io/crates/acts-server
+adabraka_collections,Cargo,Rust Crates,Augani,2026,2026-02-17,https://github.com/Augani/adabraka-gpui,https://crates.io/crates/adabraka_collections
+adapto_client_protocol,Cargo,Rust Crates,stukenov,2026,2026-05-27,https://github.com/stukenov/adapto-core,https://crates.io/crates/adapto_client_protocol
+adapto_ssr,Cargo,Rust Crates,stukenov,2026,2026-05-27,https://github.com/stukenov/adapto-core,https://crates.io/crates/adapto_ssr
+adb-remote-cli,Cargo,Rust Crates,goodboyneon,2026,2026-08-09,https://github.com/goodboyneon/adb-remote-cli,https://crates.io/crates/adb-remote-cli
+adblite-rs,Cargo,Rust Crates,,2026,2026-07-09,,https://crates.io/crates/adblite-rs
+adforge-lsp,Cargo,Rust Crates,florisvoskamp,2026,2026-06-30,https://github.com/florisvoskamp/forge,https://crates.io/crates/adforge-lsp
+admission,Cargo,Rust Crates,,2026,2026-04-04,,https://crates.io/crates/admission
+adobe-font-parser,Cargo,Rust Crates,,2026,2026-06-01,https://git.farsight.zrh/Farsight/pdf-core,https://crates.io/crates/adobe-font-parser
+adoctra-highlight,Cargo,Rust Crates,avskor,2026,2026-12-05,https://github.com/avskor/adoctra,https://crates.io/crates/adoctra-highlight
+advisorygraphen-lift,Cargo,Rust Crates,CAPHTECH,2026,2026-06-04,https://github.com/CAPHTECH/advisorygraphen,https://crates.io/crates/advisorygraphen-lift
+aecr-civil,Cargo,Rust Crates,ml rust,2026,2026-12-06,https://github.com/ml-rust/aecr,https://crates.io/crates/aecr-civil
+aegis-agent-core,Cargo,Rust Crates,Druuugbug,2026,2026-07-17,https://github.com/Druuugbug/Aegis,https://crates.io/crates/aegis-agent-core
+aegis-netguard-client-sdk,Cargo,Rust Crates,NattawatRyu,2026,2026-10-14,https://github.com/NattawatRyu/aegis,https://crates.io/crates/aegis-netguard-client-sdk
+aegis-security,Cargo,Rust Crates,Druuugbug,2026,2026-07-17,https://github.com/Druuugbug/Aegis,https://crates.io/crates/aegis-security
+aemulus-servers,Cargo,Rust Crates,Artur Galstyan,2026,2026-11-29,https://github.com/Artur-Galstyan/aemulus,https://crates.io/crates/aemulus-servers
+aeon-macros,Cargo,Rust Crates,sylviamesicek,2026,2026-04-08,https://github.com/sylviamesicek/aeon,https://crates.io/crates/aeon-macros
+aeonic-policy,Cargo,Rust Crates,AeronicWarrior,2026,2026-04-05,https://github.com/AeronicWarrior/aeonic,https://crates.io/crates/aeonic-policy
+aequora-authority,Cargo,Rust Crates,irshadali5,2026,2026-09-09,https://github.com/irshadali5/aequora,https://crates.io/crates/aequora-authority
